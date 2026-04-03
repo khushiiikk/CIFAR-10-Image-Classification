@@ -94,24 +94,3 @@ pip install tensorflow matplotlib numpy
 
 # Run the notebook/script
 python cifar10_classification.py
-📈 Training Progress
-<details>
-<summary>🖱️ <b>Click to see training curves</b></summary>
-Table
-Accuracy	Loss
-📈 Training acc increases steadily	📉 Training loss decreases consistently
-📊 Validation acc plateaus after ~20 epochs	📊 Validation loss stabilizes with mild fluctuations
-✅ Good generalization, mild overfitting	🎯 Model converges successfully
-</details>
-🎮 Interactive Features
-🖼️ Visualize Samples — See 4×4 grid of training images with labels
-📊 Plot History — Track accuracy/loss over 30 epochs
-🔮 Make Predictions — Test model on unseen images
-⚡ Real-time Inference — Get predictions in milliseconds
-🛠️ Tech Stack
-<p align="center">
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white" height="30"/>
-  <img src="https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white" height="30"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" height="30"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557c?style=flat&logo=python&logoColor=white" height="30"/>
-</p>
