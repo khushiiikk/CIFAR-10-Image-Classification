@@ -84,6 +84,7 @@ Copy
 
 ```bash
 # Clone the repository
+
 git clone https://github.com/khushiikkk/CIFAR-10-Image-Classification.git
 
 # Navigate to project
